@@ -5,5 +5,3 @@ Welcome to the Taskwarrior-Flutter wiki!
 * The project is a flutter application for TaskWarrior. This is a mobile application based on TaskWarrior Linux CLI and has the functionality of connecting to TaskServer from it you can sync your tasks from CLI to your smartphone.
 
 * It has sorting, and searching features and a profile feature for maintaining different profiles for different tasks.
-
-`A mobile app of TaskWarrior in Flutter`
