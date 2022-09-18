@@ -2,21 +2,19 @@ Contribution to the project can be made if you have some improvements for the pr
 
 Please make sure you specify the commit type when opening pull requests:
 
-`feat: The new feature you're proposing
+`feat: The new feature you're proposing`
 
-fix: A bug fix in the project
+`fix: A bug fix in the project`
 
-style: Feature and updates related to UI improvements and styling
+`style: Feature and updates related to UI improvements and styling`
 
-test: Everything related to testing
+`test: Everything related to testing`
 
-docs: Everything related to documentation
+`docs: Everything related to documentation`
 
-refactor: Regular code refactoring and maintenance `
+`refactor: Regular code refactoring and maintenance `
 
 # Development Practices
-
-***
 
 Use Flutter 2.2.2 or later for development (as on 07-08-2021)
 Flutter 2.2.2 • channel stable • https://github.com/flutter/flutter.git
