@@ -2,7 +2,7 @@
 ### [Home](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Home)
 
 # **Requirements**
-### [Requirements and Usage](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Home)
+### [Requirements and Usage](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Requirements-&-Usage
 
 # **Setup and Configuration**
 ### [Getting Started](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Setup-&-Configuration)
