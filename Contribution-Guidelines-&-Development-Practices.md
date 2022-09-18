@@ -23,18 +23,21 @@ Framework • revision d79295af24 (8 weeks ago) • 2021-06-11 08:56:01 -0700
 Engine • revision 91c9fc8fe0
 Tools • Dart 2.13.3
 ```
-The file naming convention used in the project is [Snakecase](https://en.wikipedia.org/wiki/Snake_case) naming convention and must be followed without fail.
-Example -
+* The file naming convention used in the project is [Snakecase](https://en.wikipedia.org/wiki/Snake_case) naming convention and must be followed without fail.
+```Example -
 
 File names : services_info.dart, dev_api_service.dart, home_view.dart
 Folder names : api, disk_explorer, smart_widgets
-The colors, dimensions and any constant used for UI/UX design can be defined in its respective theme file in /lib/ui/shared/shared_styles.dart.
-Document the functions, classes and any logic implemented by you for every file required.
-The practices mentioned in this [link](https://dart.dev/guides/language/effective-dart/documentation) must be followed without fail.
-Community
+```
+* The colors, dimensions and any constant used for UI/UX design can be defined in its respective theme file in /lib/ui/shared/shared_styles.dart.
+* Document the functions, classes and any logic implemented by you for every file required.
+* The practices mentioned in this [link](https://dart.dev/guides/language/effective-dart/documentation) must be followed without fail.
+
+# Community
+
 You may join the gsoc-rutorrent channel of CCExtractor community through slack and propose improvements to the project.
 
-CCExtractor Development on [Slack](https://ccextractor.org/public:general:support?)
+* CCExtractor Development on [Slack](https://ccextractor.org/public:general:support?)
 
 
 
