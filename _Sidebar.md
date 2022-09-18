@@ -19,4 +19,4 @@
 ### [Stubbing Network Calls for Unit Testing](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Home)
 
 # **Contribution**
-### [Contribution Guidelines and Development Practices](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Home)
+### [Contribution Guidelines and Development Practices](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Contribution-Guidelines-&-Development-Practices)
