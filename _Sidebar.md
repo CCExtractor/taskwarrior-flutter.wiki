@@ -10,8 +10,5 @@
 # **Architecture**
 ### [Overview](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Architecture)
 
-# **Testing**
-### [Guidelines](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Home)
-
 # **Contribution**
 ### [Contribution Guidelines and Development Practices](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Contribution-Guidelines-&-Development-Practices)
