@@ -8,7 +8,7 @@
 ### [Getting Started](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Setup-&-Configuration)
 
 # **Architecture**
-### [Overview](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Home)
+### [Overview](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Architecture)
 
 # **Testing**
 ### [Guidelines](https://github.com/NishantSinghal19/taskwarrior-flutter/wiki/Home)
