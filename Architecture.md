@@ -6,6 +6,7 @@ The architecture is very simple. It consists of 3 major pieces, everything else 
 * View: Shows the UI to the user. Single widgets also qualify as views (for consistency in terminology) a view, in this case, is not a "Page" it's just a UI representation.
 * ViewModel: Manages the state of the View, business logic, and any other logic as required from user interaction. It does this by making use of the services
 * Services: A wrapper of a single functionality/feature set. This is commonly used to wrap things like showing a dialog, wrapping database functionality, integrating an API, etc.
+
 Few rules for better understanding and implementation:
 
 * Views should never MAKE USE of services directly.
@@ -87,7 +88,8 @@ So we create a new View Model for every screen on our app. The Services are acce
 |
 +----utils
 |
-+----main.dart```
++----main.dart
+```
 # Resources
 [Youtube Playlist](https://www.youtube.com/watch?v=DO8le1W_HqQ&list=PLdTodMosi-BwM4XkagNwe4KADOMWQS5X-)
 
