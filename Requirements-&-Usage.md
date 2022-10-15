@@ -6,4 +6,4 @@ First set up flutter on your device and can try the app using the flutter run in
 
 # Using APK
 
-You can download it from this drive link - [TaskWarrior](https://drive.google.com/file/d/1q3g5LapJCFktD4Zc8R3aW06EVHBCEDGZ/view?usp=sharing)
+You can check the release of Taskwarrior app for it
